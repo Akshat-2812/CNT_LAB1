@@ -1,0 +1,77 @@
+# --------------------------------------
+# Node.js Modules & Caches
+# --------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+.pnpm-store/
+
+# --------------------------------------
+# Environment Variables
+# --------------------------------------
+.env
+.env.local
+.env.*.local
+
+# --------------------------------------
+# Logs
+# --------------------------------------
+logs/
+*.log
+debug.log
+error.log
+nohup.out
+
+# --------------------------------------
+# OS-Specific Files
+# --------------------------------------
+.DS_Store
+Thumbs.db
+
+# --------------------------------------
+# IDE / Editor specific
+# --------------------------------------
+.vscode/
+.idea/
+*.iml
+
+# --------------------------------------
+# Build / Temp / Cache
+# --------------------------------------
+dist/
+build/
+tmp/
+temp/
+.cache/
+coverage/
+.nyc_output/
+
+# --------------------------------------
+# Uploads (optional: if storing files locally)
+# Comment this if you commit uploaded files
+# --------------------------------------
+/uploads/
+/public/uploads/
+
+# --------------------------------------
+# PM2 / Nodemon / TypeScript
+# --------------------------------------
+.pids
+*.pid
+*.seed
+*.pid.lock
+
+# Nodemon
+.nodemonignore
+
+# TypeScript (if using)
+*.tsbuildinfo
+
+# --------------------------------------
+# Misc
+# --------------------------------------
+*.bak
+*.swp
